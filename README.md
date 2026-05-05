@@ -23,7 +23,7 @@ A geeky Proof of Concept (PoC) tool that connects a **Feishu (Lark) WebSocket** 
 ### 🚀 Run in Background & Auto-start (Windows)
 1. **Normal Run:** Double-click `start_feishu_bridge.bat` to see the console logs.
 2. **Run Silently (No window):** Double-click `run_hidden.vbs` to run it invisibly in the background.
-3. **Auto-start on Boot:** Press `Win + R`, type `shell:startup`, and press Enter. Create a shortcut of `run_hidden.vbs` and paste it into that Startup folder.
+3. **Auto-start on Boot:** We've provided an automated script. Just double-click `install_autostart.bat` and it will automatically set up background launching for your next boot. No manual configuration needed.
 
 ---
 <a name="chinese"></a>
@@ -47,4 +47,4 @@ A geeky Proof of Concept (PoC) tool that connects a **Feishu (Lark) WebSocket** 
 为了获得无缝的体验，建议配置静默运行：
 1. **常规运行:** 双击 `start_feishu_bridge.bat` 即可运行并查看日志。
 2. **隐藏黑框静默运行:** 双击 `run_hidden.vbs`，它会在后台默默工作，不打扰你的任务栏。
-3. **开机自动启动:** 按下 `Win + R`，输入 `shell:startup` 回车。将 `run_hidden.vbs` 右键创建一个“快捷方式”，并把快捷方式拖入刚刚打开的“启动”文件夹中即可。
+3. **一键开启开机自启:** 双击 `install_autostart.bat`，脚本会自动把后台启动任务帮你配置好。能让代码干的事，绝对不让你手动去配置。
