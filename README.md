@@ -20,6 +20,11 @@ A geeky Proof of Concept (PoC) tool that connects a **Feishu (Lark) WebSocket** 
 3. Run: `python feishu_bridge.py`
 4. Send `/claude`, `/gemini`, `/new`, or direct prompts to your bot on your phone!
 
+### 🚀 Run in Background & Auto-start (Windows)
+1. **Normal Run:** Double-click `start_feishu_bridge.bat` to see the console logs.
+2. **Run Silently (No window):** Double-click `run_hidden.vbs` to run it invisibly in the background.
+3. **Auto-start on Boot:** Press `Win + R`, type `shell:startup`, and press Enter. Create a shortcut of `run_hidden.vbs` and paste it into that Startup folder.
+
 ---
 <a name="chinese"></a>
 ## 🇨🇳 中文
@@ -37,3 +42,9 @@ A geeky Proof of Concept (PoC) tool that connects a **Feishu (Lark) WebSocket** 
 2. 复制 `.env.example` 为 `.env`，填入飞书开发者凭证。
 3. 运行: `python feishu_bridge.py`
 4. 在飞书中私聊机器人发送 `/claude`, `/gemini`, `/new` 或直接输入文字，你的桌面电脑就会自动开始跑代码了！
+
+### 🚀 后台运行与开机自启 (Windows)
+为了获得无缝的体验，建议配置静默运行：
+1. **常规运行:** 双击 `start_feishu_bridge.bat` 即可运行并查看日志。
+2. **隐藏黑框静默运行:** 双击 `run_hidden.vbs`，它会在后台默默工作，不打扰你的任务栏。
+3. **开机自动启动:** 按下 `Win + R`，输入 `shell:startup` 回车。将 `run_hidden.vbs` 右键创建一个“快捷方式”，并把快捷方式拖入刚刚打开的“启动”文件夹中即可。
