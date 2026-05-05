@@ -1,0 +1,15 @@
+# 环境变量（绝对不能传）
+.env
+
+# 不想开源的微信桥接代码
+wxbridge/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 编辑器配置
+.vscode/
+.idea/
